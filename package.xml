@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>Leezerd</name>
+  <description>Parametric finger-joint boxes for laser cutting: assembled 3D view, flat layout, SVG, DXF and Bambu Suite export. In English and French.</description>
+  <version>1.0.0</version>
+  <date>2026-12-26</date>
+  <maintainer>Cutty6343</maintainer>
+  <author>Cutty6343</author>
+  <license file="LICENSE">LGPL-2.1-or-later</license>
+  <url type="repository" branch="main">https://github.com/Cutty6343/Leezerd</url>
+  <url type="readme">https://github.com/Cutty6343/Leezerd/blob/main/README.md</url>
+  <url type="bugtracker">https://github.com/Cutty6343/Leezerd/issues</url>
+  <content>
+    <workbench>
+      <classname>BoiteLaserWorkbench</classname>
+      <subdirectory>./</subdirectory>
+      <icon>icones/atelier.svg</icon>
+    </workbench>
+  </content>
+</package>
