@@ -25,8 +25,8 @@ qu'elle soit.
 
 *English: see README.md.*
 
-Conçu avec FreeCAD 26.3. Essayé aussi sur les versions 0.19, 0.21, 1.0 et 1.1 (sous
-Linux) ; le coffret articulé dans Assembly demande la 1.0 ou plus récente.
+Conçu avec FreeCAD 26.3. Essayé aussi sur les versions 0.19 (Windows et Linux),
+0.21, 1.0 et 1.1 (Linux) ; le coffret articulé dans Assembly demande la 1.0 ou plus récente.
 
 ## Installer
 
@@ -38,7 +38,7 @@ Linux) ; le coffret articulé dans Assembly demande la 1.0 ou plus récente.
 3. Ouvrir le gestionnaire d'extensions (menu Outils), chercher **Leezerd**, l'installer, puis
    redémarrer FreeCAD.
 
-**À la main** : sur la page GitHub, bouton **Code** > **Download ZIP**. Taper
+**À la main** (seule façon avec FreeCAD 0.19) : sur la page GitHub, bouton **Code** > **Download ZIP**. Taper
 `App.getUserAppDataDir()` dans la console Python de FreeCAD pour connaître son dossier, et y
 décompresser le zip dans le sous-dossier `Mod` (à créer s'il n'existe pas). Renommer le dossier
 `Leezerd-main` en `Leezerd`, pour obtenir `Mod/Leezerd/InitGui.py`. Redémarrer FreeCAD.

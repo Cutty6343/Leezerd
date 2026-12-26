@@ -22,7 +22,8 @@ as is, without any promise of performance whatsoever.
 
 *Français : voir LISEZMOI.md.*
 
-Developed with FreeCAD 26.3. Also tried on versions 0.19, 0.21, 1.0 and 1.1 (on Linux);
+Developed with FreeCAD 26.3. Also tried on versions 0.19 (Windows and Linux), 0.21, 1.0
+and 1.1 (Linux);
 the hinged case in Assembly needs 1.0 or later.
 
 ## Installation
@@ -34,7 +35,7 @@ the hinged case in Assembly needs 1.0 or later.
 3. Open the Addon Manager (Tools menu), search for **Leezerd**, install it, then restart
    FreeCAD.
 
-**By hand**: on the GitHub page, use **Code** > **Download ZIP**. Type
+**By hand** (the only way with FreeCAD 0.19): on the GitHub page, use **Code** > **Download ZIP**. Type
 `App.getUserAppDataDir()` in the FreeCAD Python console to find its folder, and unzip the file
 into the `Mod` subfolder (create it if needed). Rename the `Leezerd-main` folder to `Leezerd`, so
 that you get `Mod/Leezerd/InitGui.py`. Restart FreeCAD.
